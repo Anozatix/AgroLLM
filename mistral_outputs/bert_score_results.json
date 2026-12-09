@@ -1,0 +1,842 @@
+{
+    "overall": {
+        "precision": 0.1856,
+        "recall": 0.1661,
+        "f1": 0.1767,
+        "total_responses": 100
+    },
+    "task_wise": [
+        {
+            "task_type": "constraints_and_opportunities",
+            "bert_precision": 0.0699,
+            "bert_recall": 0.0092,
+            "bert_f1": 0.0408
+        },
+        {
+            "task_type": "evidence_based_assessment",
+            "bert_precision": 0.0908,
+            "bert_recall": 0.042,
+            "bert_f1": 0.0676
+        },
+        {
+            "task_type": "field_characterization",
+            "bert_precision": 0.4022,
+            "bert_recall": 0.4012,
+            "bert_f1": 0.4026
+        },
+        {
+            "task_type": "rice_fallow_analysis",
+            "bert_precision": 0.2182,
+            "bert_recall": 0.1092,
+            "bert_f1": 0.1642
+        },
+        {
+            "task_type": "soil_weather_analysis",
+            "bert_precision": 0.1471,
+            "bert_recall": 0.2687,
+            "bert_f1": 0.2084
+        }
+    ],
+    "individual_results": [
+        {
+            "prompt_id": "FIELD0001_P01",
+            "field_id": "FIELD0001",
+            "task_type": "field_characterization",
+            "bert_precision": 0.3587,
+            "bert_recall": 0.3506,
+            "bert_f1": 0.3557
+        },
+        {
+            "prompt_id": "FIELD0001_P02",
+            "field_id": "FIELD0001",
+            "task_type": "soil_weather_analysis",
+            "bert_precision": 0.0277,
+            "bert_recall": 0.1818,
+            "bert_f1": 0.105
+        },
+        {
+            "prompt_id": "FIELD0001_P03",
+            "field_id": "FIELD0001",
+            "task_type": "rice_fallow_analysis",
+            "bert_precision": 0.1737,
+            "bert_recall": -0.0796,
+            "bert_f1": 0.0454
+        },
+        {
+            "prompt_id": "FIELD0001_P04",
+            "field_id": "FIELD0001",
+            "task_type": "constraints_and_opportunities",
+            "bert_precision": 0.1896,
+            "bert_recall": 0.1865,
+            "bert_f1": 0.1894
+        },
+        {
+            "prompt_id": "FIELD0001_P05",
+            "field_id": "FIELD0001",
+            "task_type": "evidence_based_assessment",
+            "bert_precision": 0.0765,
+            "bert_recall": -0.0149,
+            "bert_f1": 0.032
+        },
+        {
+            "prompt_id": "FIELD0002_P01",
+            "field_id": "FIELD0002",
+            "task_type": "field_characterization",
+            "bert_precision": 0.3499,
+            "bert_recall": 0.3631,
+            "bert_f1": 0.3575
+        },
+        {
+            "prompt_id": "FIELD0002_P02",
+            "field_id": "FIELD0002",
+            "task_type": "soil_weather_analysis",
+            "bert_precision": 0.0788,
+            "bert_recall": 0.2167,
+            "bert_f1": 0.1482
+        },
+        {
+            "prompt_id": "FIELD0002_P03",
+            "field_id": "FIELD0002",
+            "task_type": "rice_fallow_analysis",
+            "bert_precision": 0.1987,
+            "bert_recall": 0.1176,
+            "bert_f1": 0.1592
+        },
+        {
+            "prompt_id": "FIELD0002_P04",
+            "field_id": "FIELD0002",
+            "task_type": "constraints_and_opportunities",
+            "bert_precision": 0.0686,
+            "bert_recall": -0.0176,
+            "bert_f1": 0.0267
+        },
+        {
+            "prompt_id": "FIELD0002_P05",
+            "field_id": "FIELD0002",
+            "task_type": "evidence_based_assessment",
+            "bert_precision": 0.0737,
+            "bert_recall": 0.0199,
+            "bert_f1": 0.0482
+        },
+        {
+            "prompt_id": "FIELD0003_P01",
+            "field_id": "FIELD0003",
+            "task_type": "field_characterization",
+            "bert_precision": 0.3392,
+            "bert_recall": 0.3371,
+            "bert_f1": 0.3392
+        },
+        {
+            "prompt_id": "FIELD0003_P02",
+            "field_id": "FIELD0003",
+            "task_type": "soil_weather_analysis",
+            "bert_precision": 0.2987,
+            "bert_recall": 0.3925,
+            "bert_f1": 0.3462
+        },
+        {
+            "prompt_id": "FIELD0003_P03",
+            "field_id": "FIELD0003",
+            "task_type": "rice_fallow_analysis",
+            "bert_precision": 0.1071,
+            "bert_recall": -0.0961,
+            "bert_f1": 0.005
+        },
+        {
+            "prompt_id": "FIELD0003_P04",
+            "field_id": "FIELD0003",
+            "task_type": "constraints_and_opportunities",
+            "bert_precision": 0.0093,
+            "bert_recall": -0.0857,
+            "bert_f1": -0.037
+        },
+        {
+            "prompt_id": "FIELD0003_P05",
+            "field_id": "FIELD0003",
+            "task_type": "evidence_based_assessment",
+            "bert_precision": 0.0585,
+            "bert_recall": 0.0029,
+            "bert_f1": 0.0321
+        },
+        {
+            "prompt_id": "FIELD0004_P01",
+            "field_id": "FIELD0004",
+            "task_type": "field_characterization",
+            "bert_precision": 0.4295,
+            "bert_recall": 0.4199,
+            "bert_f1": 0.4256
+        },
+        {
+            "prompt_id": "FIELD0004_P02",
+            "field_id": "FIELD0004",
+            "task_type": "soil_weather_analysis",
+            "bert_precision": 0.0264,
+            "bert_recall": 0.1549,
+            "bert_f1": 0.0913
+        },
+        {
+            "prompt_id": "FIELD0004_P03",
+            "field_id": "FIELD0004",
+            "task_type": "rice_fallow_analysis",
+            "bert_precision": 0.257,
+            "bert_recall": 0.0382,
+            "bert_f1": 0.1466
+        },
+        {
+            "prompt_id": "FIELD0004_P04",
+            "field_id": "FIELD0004",
+            "task_type": "constraints_and_opportunities",
+            "bert_precision": 0.0688,
+            "bert_recall": 0.0199,
+            "bert_f1": 0.0458
+        },
+        {
+            "prompt_id": "FIELD0004_P05",
+            "field_id": "FIELD0004",
+            "task_type": "evidence_based_assessment",
+            "bert_precision": 0.0297,
+            "bert_recall": -0.1172,
+            "bert_f1": -0.0432
+        },
+        {
+            "prompt_id": "FIELD0005_P01",
+            "field_id": "FIELD0005",
+            "task_type": "field_characterization",
+            "bert_precision": 0.4765,
+            "bert_recall": 0.4794,
+            "bert_f1": 0.4788
+        },
+        {
+            "prompt_id": "FIELD0005_P02",
+            "field_id": "FIELD0005",
+            "task_type": "soil_weather_analysis",
+            "bert_precision": 0.1051,
+            "bert_recall": 0.1867,
+            "bert_f1": 0.1469
+        },
+        {
+            "prompt_id": "FIELD0005_P03",
+            "field_id": "FIELD0005",
+            "task_type": "rice_fallow_analysis",
+            "bert_precision": 0.2244,
+            "bert_recall": 0.1644,
+            "bert_f1": 0.1955
+        },
+        {
+            "prompt_id": "FIELD0005_P04",
+            "field_id": "FIELD0005",
+            "task_type": "constraints_and_opportunities",
+            "bert_precision": 0.0475,
+            "bert_recall": -0.0401,
+            "bert_f1": 0.0049
+        },
+        {
+            "prompt_id": "FIELD0005_P05",
+            "field_id": "FIELD0005",
+            "task_type": "evidence_based_assessment",
+            "bert_precision": 0.1384,
+            "bert_recall": 0.1154,
+            "bert_f1": 0.1283
+        },
+        {
+            "prompt_id": "FIELD0006_P01",
+            "field_id": "FIELD0006",
+            "task_type": "field_characterization",
+            "bert_precision": 0.43,
+            "bert_recall": 0.4544,
+            "bert_f1": 0.4431
+        },
+        {
+            "prompt_id": "FIELD0006_P02",
+            "field_id": "FIELD0006",
+            "task_type": "soil_weather_analysis",
+            "bert_precision": 0.1592,
+            "bert_recall": 0.2875,
+            "bert_f1": 0.2238
+        },
+        {
+            "prompt_id": "FIELD0006_P03",
+            "field_id": "FIELD0006",
+            "task_type": "rice_fallow_analysis",
+            "bert_precision": 0.2638,
+            "bert_recall": 0.1104,
+            "bert_f1": 0.1873
+        },
+        {
+            "prompt_id": "FIELD0006_P04",
+            "field_id": "FIELD0006",
+            "task_type": "constraints_and_opportunities",
+            "bert_precision": 0.1102,
+            "bert_recall": 0.0277,
+            "bert_f1": 0.0701
+        },
+        {
+            "prompt_id": "FIELD0006_P05",
+            "field_id": "FIELD0006",
+            "task_type": "evidence_based_assessment",
+            "bert_precision": 0.0368,
+            "bert_recall": -0.0141,
+            "bert_f1": 0.0128
+        },
+        {
+            "prompt_id": "FIELD0007_P01",
+            "field_id": "FIELD0007",
+            "task_type": "field_characterization",
+            "bert_precision": 0.4298,
+            "bert_recall": 0.4182,
+            "bert_f1": 0.4249
+        },
+        {
+            "prompt_id": "FIELD0007_P02",
+            "field_id": "FIELD0007",
+            "task_type": "soil_weather_analysis",
+            "bert_precision": 0.1276,
+            "bert_recall": 0.2814,
+            "bert_f1": 0.2047
+        },
+        {
+            "prompt_id": "FIELD0007_P03",
+            "field_id": "FIELD0007",
+            "task_type": "rice_fallow_analysis",
+            "bert_precision": 0.2495,
+            "bert_recall": 0.095,
+            "bert_f1": 0.1724
+        },
+        {
+            "prompt_id": "FIELD0007_P04",
+            "field_id": "FIELD0007",
+            "task_type": "constraints_and_opportunities",
+            "bert_precision": 0.0123,
+            "bert_recall": -0.1179,
+            "bert_f1": -0.052
+        },
+        {
+            "prompt_id": "FIELD0007_P05",
+            "field_id": "FIELD0007",
+            "task_type": "evidence_based_assessment",
+            "bert_precision": 0.1232,
+            "bert_recall": -0.108,
+            "bert_f1": 0.0065
+        },
+        {
+            "prompt_id": "FIELD0008_P01",
+            "field_id": "FIELD0008",
+            "task_type": "field_characterization",
+            "bert_precision": 0.4568,
+            "bert_recall": 0.451,
+            "bert_f1": 0.4548
+        },
+        {
+            "prompt_id": "FIELD0008_P02",
+            "field_id": "FIELD0008",
+            "task_type": "soil_weather_analysis",
+            "bert_precision": 0.1627,
+            "bert_recall": 0.2404,
+            "bert_f1": 0.2025
+        },
+        {
+            "prompt_id": "FIELD0008_P03",
+            "field_id": "FIELD0008",
+            "task_type": "rice_fallow_analysis",
+            "bert_precision": 0.1563,
+            "bert_recall": 0.0237,
+            "bert_f1": 0.0906
+        },
+        {
+            "prompt_id": "FIELD0008_P04",
+            "field_id": "FIELD0008",
+            "task_type": "constraints_and_opportunities",
+            "bert_precision": 0.0908,
+            "bert_recall": 0.033,
+            "bert_f1": 0.0633
+        },
+        {
+            "prompt_id": "FIELD0008_P05",
+            "field_id": "FIELD0008",
+            "task_type": "evidence_based_assessment",
+            "bert_precision": 0.0763,
+            "bert_recall": 0.0355,
+            "bert_f1": 0.0574
+        },
+        {
+            "prompt_id": "FIELD0009_P01",
+            "field_id": "FIELD0009",
+            "task_type": "field_characterization",
+            "bert_precision": 0.3902,
+            "bert_recall": 0.3735,
+            "bert_f1": 0.3828
+        },
+        {
+            "prompt_id": "FIELD0009_P02",
+            "field_id": "FIELD0009",
+            "task_type": "soil_weather_analysis",
+            "bert_precision": 0.1842,
+            "bert_recall": 0.3471,
+            "bert_f1": 0.2656
+        },
+        {
+            "prompt_id": "FIELD0009_P03",
+            "field_id": "FIELD0009",
+            "task_type": "rice_fallow_analysis",
+            "bert_precision": 0.1474,
+            "bert_recall": -0.0995,
+            "bert_f1": 0.0225
+        },
+        {
+            "prompt_id": "FIELD0009_P04",
+            "field_id": "FIELD0009",
+            "task_type": "constraints_and_opportunities",
+            "bert_precision": 0.1454,
+            "bert_recall": 0.1872,
+            "bert_f1": 0.1676
+        },
+        {
+            "prompt_id": "FIELD0009_P05",
+            "field_id": "FIELD0009",
+            "task_type": "evidence_based_assessment",
+            "bert_precision": 0.2137,
+            "bert_recall": 0.1971,
+            "bert_f1": 0.2067
+        },
+        {
+            "prompt_id": "FIELD0010_P01",
+            "field_id": "FIELD0010",
+            "task_type": "field_characterization",
+            "bert_precision": 0.5191,
+            "bert_recall": 0.5139,
+            "bert_f1": 0.5173
+        },
+        {
+            "prompt_id": "FIELD0010_P02",
+            "field_id": "FIELD0010",
+            "task_type": "soil_weather_analysis",
+            "bert_precision": 0.1106,
+            "bert_recall": 0.2547,
+            "bert_f1": 0.1829
+        },
+        {
+            "prompt_id": "FIELD0010_P03",
+            "field_id": "FIELD0010",
+            "task_type": "rice_fallow_analysis",
+            "bert_precision": 0.2747,
+            "bert_recall": 0.2249,
+            "bert_f1": 0.2509
+        },
+        {
+            "prompt_id": "FIELD0010_P04",
+            "field_id": "FIELD0010",
+            "task_type": "constraints_and_opportunities",
+            "bert_precision": 0.0375,
+            "bert_recall": 0.0122,
+            "bert_f1": 0.0264
+        },
+        {
+            "prompt_id": "FIELD0010_P05",
+            "field_id": "FIELD0010",
+            "task_type": "evidence_based_assessment",
+            "bert_precision": 0.0614,
+            "bert_recall": 0.0011,
+            "bert_f1": 0.0327
+        },
+        {
+            "prompt_id": "FIELD0011_P01",
+            "field_id": "FIELD0011",
+            "task_type": "field_characterization",
+            "bert_precision": 0.4079,
+            "bert_recall": 0.4108,
+            "bert_f1": 0.4103
+        },
+        {
+            "prompt_id": "FIELD0011_P02",
+            "field_id": "FIELD0011",
+            "task_type": "soil_weather_analysis",
+            "bert_precision": 0.0404,
+            "bert_recall": 0.1958,
+            "bert_f1": 0.1183
+        },
+        {
+            "prompt_id": "FIELD0011_P03",
+            "field_id": "FIELD0011",
+            "task_type": "rice_fallow_analysis",
+            "bert_precision": 0.2206,
+            "bert_recall": 0.1509,
+            "bert_f1": 0.1868
+        },
+        {
+            "prompt_id": "FIELD0011_P04",
+            "field_id": "FIELD0011",
+            "task_type": "constraints_and_opportunities",
+            "bert_precision": 0.0302,
+            "bert_recall": 0.0384,
+            "bert_f1": 0.0359
+        },
+        {
+            "prompt_id": "FIELD0011_P05",
+            "field_id": "FIELD0011",
+            "task_type": "evidence_based_assessment",
+            "bert_precision": 0.0744,
+            "bert_recall": 0.061,
+            "bert_f1": 0.0692
+        },
+        {
+            "prompt_id": "FIELD0012_P01",
+            "field_id": "FIELD0012",
+            "task_type": "field_characterization",
+            "bert_precision": 0.2985,
+            "bert_recall": 0.3301,
+            "bert_f1": 0.3154
+        },
+        {
+            "prompt_id": "FIELD0012_P02",
+            "field_id": "FIELD0012",
+            "task_type": "soil_weather_analysis",
+            "bert_precision": 0.1773,
+            "bert_recall": 0.3447,
+            "bert_f1": 0.2609
+        },
+        {
+            "prompt_id": "FIELD0012_P03",
+            "field_id": "FIELD0012",
+            "task_type": "rice_fallow_analysis",
+            "bert_precision": 0.2087,
+            "bert_recall": 0.0486,
+            "bert_f1": 0.1288
+        },
+        {
+            "prompt_id": "FIELD0012_P04",
+            "field_id": "FIELD0012",
+            "task_type": "constraints_and_opportunities",
+            "bert_precision": 0.1013,
+            "bert_recall": -0.021,
+            "bert_f1": 0.0409
+        },
+        {
+            "prompt_id": "FIELD0012_P05",
+            "field_id": "FIELD0012",
+            "task_type": "evidence_based_assessment",
+            "bert_precision": 0.091,
+            "bert_recall": -0.0389,
+            "bert_f1": 0.0268
+        },
+        {
+            "prompt_id": "FIELD0013_P01",
+            "field_id": "FIELD0013",
+            "task_type": "field_characterization",
+            "bert_precision": 0.3934,
+            "bert_recall": 0.4235,
+            "bert_f1": 0.4094
+        },
+        {
+            "prompt_id": "FIELD0013_P02",
+            "field_id": "FIELD0013",
+            "task_type": "soil_weather_analysis",
+            "bert_precision": 0.2928,
+            "bert_recall": 0.3693,
+            "bert_f1": 0.3318
+        },
+        {
+            "prompt_id": "FIELD0013_P03",
+            "field_id": "FIELD0013",
+            "task_type": "rice_fallow_analysis",
+            "bert_precision": 0.3362,
+            "bert_recall": 0.2863,
+            "bert_f1": 0.3122
+        },
+        {
+            "prompt_id": "FIELD0013_P04",
+            "field_id": "FIELD0013",
+            "task_type": "constraints_and_opportunities",
+            "bert_precision": 0.0422,
+            "bert_recall": -0.0595,
+            "bert_f1": -0.0076
+        },
+        {
+            "prompt_id": "FIELD0013_P05",
+            "field_id": "FIELD0013",
+            "task_type": "evidence_based_assessment",
+            "bert_precision": 0.0985,
+            "bert_recall": 0.1104,
+            "bert_f1": 0.1059
+        },
+        {
+            "prompt_id": "FIELD0014_P01",
+            "field_id": "FIELD0014",
+            "task_type": "field_characterization",
+            "bert_precision": 0.3862,
+            "bert_recall": 0.3945,
+            "bert_f1": 0.3914
+        },
+        {
+            "prompt_id": "FIELD0014_P02",
+            "field_id": "FIELD0014",
+            "task_type": "soil_weather_analysis",
+            "bert_precision": 0.1395,
+            "bert_recall": 0.3014,
+            "bert_f1": 0.2205
+        },
+        {
+            "prompt_id": "FIELD0014_P03",
+            "field_id": "FIELD0014",
+            "task_type": "rice_fallow_analysis",
+            "bert_precision": 0.2773,
+            "bert_recall": 0.2237,
+            "bert_f1": 0.2515
+        },
+        {
+            "prompt_id": "FIELD0014_P04",
+            "field_id": "FIELD0014",
+            "task_type": "constraints_and_opportunities",
+            "bert_precision": 0.0838,
+            "bert_recall": 0.0566,
+            "bert_f1": 0.0716
+        },
+        {
+            "prompt_id": "FIELD0014_P05",
+            "field_id": "FIELD0014",
+            "task_type": "evidence_based_assessment",
+            "bert_precision": 0.0563,
+            "bert_recall": 0.0132,
+            "bert_f1": 0.0362
+        },
+        {
+            "prompt_id": "FIELD0015_P01",
+            "field_id": "FIELD0015",
+            "task_type": "field_characterization",
+            "bert_precision": 0.3203,
+            "bert_recall": 0.2846,
+            "bert_f1": 0.3035
+        },
+        {
+            "prompt_id": "FIELD0015_P02",
+            "field_id": "FIELD0015",
+            "task_type": "soil_weather_analysis",
+            "bert_precision": 0.1821,
+            "bert_recall": 0.2387,
+            "bert_f1": 0.2115
+        },
+        {
+            "prompt_id": "FIELD0015_P03",
+            "field_id": "FIELD0015",
+            "task_type": "rice_fallow_analysis",
+            "bert_precision": 0.3076,
+            "bert_recall": 0.275,
+            "bert_f1": 0.2924
+        },
+        {
+            "prompt_id": "FIELD0015_P04",
+            "field_id": "FIELD0015",
+            "task_type": "constraints_and_opportunities",
+            "bert_precision": 0.0267,
+            "bert_recall": -0.0535,
+            "bert_f1": -0.0121
+        },
+        {
+            "prompt_id": "FIELD0015_P05",
+            "field_id": "FIELD0015",
+            "task_type": "evidence_based_assessment",
+            "bert_precision": 0.1302,
+            "bert_recall": 0.1336,
+            "bert_f1": 0.1333
+        },
+        {
+            "prompt_id": "FIELD0016_P01",
+            "field_id": "FIELD0016",
+            "task_type": "field_characterization",
+            "bert_precision": 0.4598,
+            "bert_recall": 0.4558,
+            "bert_f1": 0.4587
+        },
+        {
+            "prompt_id": "FIELD0016_P02",
+            "field_id": "FIELD0016",
+            "task_type": "soil_weather_analysis",
+            "bert_precision": 0.1123,
+            "bert_recall": 0.2488,
+            "bert_f1": 0.181
+        },
+        {
+            "prompt_id": "FIELD0016_P03",
+            "field_id": "FIELD0016",
+            "task_type": "rice_fallow_analysis",
+            "bert_precision": 0.0473,
+            "bert_recall": -0.0047,
+            "bert_f1": 0.0228
+        },
+        {
+            "prompt_id": "FIELD0016_P04",
+            "field_id": "FIELD0016",
+            "task_type": "constraints_and_opportunities",
+            "bert_precision": 0.173,
+            "bert_recall": 0.0689,
+            "bert_f1": 0.1218
+        },
+        {
+            "prompt_id": "FIELD0016_P05",
+            "field_id": "FIELD0016",
+            "task_type": "evidence_based_assessment",
+            "bert_precision": 0.1745,
+            "bert_recall": 0.1988,
+            "bert_f1": 0.188
+        },
+        {
+            "prompt_id": "FIELD0017_P01",
+            "field_id": "FIELD0017",
+            "task_type": "field_characterization",
+            "bert_precision": 0.3055,
+            "bert_recall": 0.3098,
+            "bert_f1": 0.3087
+        },
+        {
+            "prompt_id": "FIELD0017_P02",
+            "field_id": "FIELD0017",
+            "task_type": "soil_weather_analysis",
+            "bert_precision": 0.2355,
+            "bert_recall": 0.3576,
+            "bert_f1": 0.297
+        },
+        {
+            "prompt_id": "FIELD0017_P03",
+            "field_id": "FIELD0017",
+            "task_type": "rice_fallow_analysis",
+            "bert_precision": 0.2733,
+            "bert_recall": 0.2222,
+            "bert_f1": 0.2488
+        },
+        {
+            "prompt_id": "FIELD0017_P04",
+            "field_id": "FIELD0017",
+            "task_type": "constraints_and_opportunities",
+            "bert_precision": 0.0416,
+            "bert_recall": -0.032,
+            "bert_f1": 0.0062
+        },
+        {
+            "prompt_id": "FIELD0017_P05",
+            "field_id": "FIELD0017",
+            "task_type": "evidence_based_assessment",
+            "bert_precision": 0.0158,
+            "bert_recall": -0.0107,
+            "bert_f1": 0.0041
+        },
+        {
+            "prompt_id": "FIELD0018_P01",
+            "field_id": "FIELD0018",
+            "task_type": "field_characterization",
+            "bert_precision": 0.4424,
+            "bert_recall": 0.4081,
+            "bert_f1": 0.4261
+        },
+        {
+            "prompt_id": "FIELD0018_P02",
+            "field_id": "FIELD0018",
+            "task_type": "soil_weather_analysis",
+            "bert_precision": 0.2068,
+            "bert_recall": 0.3528,
+            "bert_f1": 0.2799
+        },
+        {
+            "prompt_id": "FIELD0018_P03",
+            "field_id": "FIELD0018",
+            "task_type": "rice_fallow_analysis",
+            "bert_precision": 0.2893,
+            "bert_recall": 0.2287,
+            "bert_f1": 0.26
+        },
+        {
+            "prompt_id": "FIELD0018_P04",
+            "field_id": "FIELD0018",
+            "task_type": "constraints_and_opportunities",
+            "bert_precision": 0.0125,
+            "bert_recall": 0.0178,
+            "bert_f1": 0.0168
+        },
+        {
+            "prompt_id": "FIELD0018_P05",
+            "field_id": "FIELD0018",
+            "task_type": "evidence_based_assessment",
+            "bert_precision": 0.1083,
+            "bert_recall": 0.0868,
+            "bert_f1": 0.099
+        },
+        {
+            "prompt_id": "FIELD0019_P01",
+            "field_id": "FIELD0019",
+            "task_type": "field_characterization",
+            "bert_precision": 0.3842,
+            "bert_recall": 0.3914,
+            "bert_f1": 0.3888
+        },
+        {
+            "prompt_id": "FIELD0019_P02",
+            "field_id": "FIELD0019",
+            "task_type": "soil_weather_analysis",
+            "bert_precision": 0.1779,
+            "bert_recall": 0.2625,
+            "bert_f1": 0.2211
+        },
+        {
+            "prompt_id": "FIELD0019_P03",
+            "field_id": "FIELD0019",
+            "task_type": "rice_fallow_analysis",
+            "bert_precision": 0.1305,
+            "bert_recall": 0.0699,
+            "bert_f1": 0.1015
+        },
+        {
+            "prompt_id": "FIELD0019_P04",
+            "field_id": "FIELD0019",
+            "task_type": "constraints_and_opportunities",
+            "bert_precision": 0.076,
+            "bert_recall": 0.0318,
+            "bert_f1": 0.0553
+        },
+        {
+            "prompt_id": "FIELD0019_P05",
+            "field_id": "FIELD0019",
+            "task_type": "evidence_based_assessment",
+            "bert_precision": 0.1714,
+            "bert_recall": 0.1728,
+            "bert_f1": 0.1735
+        },
+        {
+            "prompt_id": "FIELD0020_P01",
+            "field_id": "FIELD0020",
+            "task_type": "field_characterization",
+            "bert_precision": 0.4656,
+            "bert_recall": 0.454,
+            "bert_f1": 0.4607
+        },
+        {
+            "prompt_id": "FIELD0020_P02",
+            "field_id": "FIELD0020",
+            "task_type": "soil_weather_analysis",
+            "bert_precision": 0.0963,
+            "bert_recall": 0.158,
+            "bert_f1": 0.1284
+        },
+        {
+            "prompt_id": "FIELD0020_P03",
+            "field_id": "FIELD0020",
+            "task_type": "rice_fallow_analysis",
+            "bert_precision": 0.2212,
+            "bert_recall": 0.1845,
+            "bert_f1": 0.2041
+        },
+        {
+            "prompt_id": "FIELD0020_P04",
+            "field_id": "FIELD0020",
+            "task_type": "constraints_and_opportunities",
+            "bert_precision": 0.0312,
+            "bert_recall": -0.0679,
+            "bert_f1": -0.0172
+        },
+        {
+            "prompt_id": "FIELD0020_P05",
+            "field_id": "FIELD0020",
+            "task_type": "evidence_based_assessment",
+            "bert_precision": 0.0076,
+            "bert_recall": -0.005,
+            "bert_f1": 0.0029
+        }
+    ]
+}

@@ -1,0 +1,46 @@
+
+# Virtual Environments
+venv/
+.AgroLLM/
+env/
+ENV/
+virtualenv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Image Files
+*.jpg
+*.jpeg
+*.png
+
+# IDE and Editor
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary Files
+*.tmp
+*.bak
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Build and Distribution
+build/
+dist/
+*.egg-info/
+
+# Environment Variables / Secrets
+.env
+.env.*
+!.env.example

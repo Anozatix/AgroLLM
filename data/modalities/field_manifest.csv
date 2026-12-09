@@ -1,0 +1,61 @@
+field_id,rgb_image,rgb_description,linked_modalities,data_status
+FIELD0001,RGB0001.png,"Dense green rice plants fill the frame, with slender stalks and developing yellow-green panicles arching above the leaves.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0002,RGB0002.png,"Young rice plants grow in distinct clumps through shallow muddy water, with reflective patches visible between the upright green leaves.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0003,RGB0003.png,"Rice plants show mixed growth and colour, with green leaves alongside yellowing blades and pale grain heads across the field.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0004,RGB0004.png,"A close view of a dense rice stand shows tall, narrow green leaves growing closely together above patches of wet soil and water.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0005,RGB0005.png,"A thick rice canopy contains numerous green stalks and drooping yellow-green panicles, with the background softly fading out of focus.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0006,RGB0006.png,"Rice plants show mixed green and yellowing leaves, with mature panicles bending among the upright stalks.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0007,RGB0007.png,A dense rice canopy fills the frame with overlapping green leaves and numerous drooping yellow-green panicles.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0008,RGB0008.png,Close-up rice panicles with pale flowering structures rise among layered green leaves and stems.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0009,RGB0009.png,"Tall green rice leaves overlap densely above shallow muddy water, with a few yellowing tips visible.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0010,RGB0010.png,"Young rice shoots grow in spaced clumps through shallow standing water, with muddy reflections between the plants.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0011,RGB0011.png,"Mature rice panicles bend over dense green foliage, with some leaves showing yellow tips and brown spots.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0012,RGB0012.png,"Heavy pale-golden rice panicles arch above long green leaves in a dense, softly focused paddy.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0013,RGB0013.png,Dense rice plants show green and yellowing leaves with grain-bearing panicles at mixed stages of maturity.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0014,RGB0014.png,"Young rice plants grow in spaced clumps through shallow muddy water, with upright green blades reflected on the wet surface.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0015,RGB0015.png,"Mature rice panicles bend under pale golden grains among green and yellowing leaves, with dense foliage filling the background.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0016,RGB0016.png,Rice plants at mixed stages of grain development show green and golden panicles rising above overlapping green leaves.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0017,RGB0017.png,A dense rice canopy contains drooping yellow-green panicles and long green leaves above shallow reflective muddy water.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0018,RGB0018.png,"The rice field contains both upright green leaves and mature drooping panicles, with golden grains and some yellowing foliage.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0019,RGB0019.png,Dense rice plants carry pale green and golden panicles that bend over a thick canopy of long leaves.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0020,RGB0020.png,Mature rice panicles with pale grains arch above green and yellowing leaves in a densely planted field.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0021,RGB0021.png,"Young rice seedlings grow in separate clumps through shallow muddy water, with reflective water visible around their bases.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0022,RGB0022.png,"Dense rice plants with green leaves and pale golden panicles fill the field, with muddy standing water visible below.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0023,RGB0023.png,A lush rice canopy shows upright green blades and several developing panicles emerging above the foliage.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0024,RGB0024.png,"Thick clusters of green rice plants rise from shallow reflective water, with layered leaves and a few yellowing tips.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0025,RGB0025.png,"Young rice seedlings grow densely through shallow muddy water, with reflective patches and wet soil between the plants.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0026,RGB0026.png,A rice paddy displays dense green foliage and numerous grain-bearing panicles at different stages of development.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0027,RGB0027.png,Mature rice panicles with pale golden grains droop among green leaves in a densely planted crop.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0028,RGB0028.png,Golden-green rice panicles and long leaves overlap throughout a mature paddy under warm natural light.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0029,RGB0029.png,A dense rice field shows green stalks and ripening panicles above patches of shallow muddy water.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0030,RGB0030.png,A thick rice crop contains upright green leaves and bending panicles with pale grains across the field.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0031,RGB0031.png,"Rice plants with heavy green-gold panicles grow in muddy, waterlogged soil, with rows receding into the background.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0032,RGB0032.png,Dense rice plants with green leaves and ripening yellow-green panicles grow above shallow muddy water.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0033,RGB0033.png,Mature rice plants fill the frame with arching golden grain heads among upright green and yellowing leaves.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0034,RGB0034.png,A thick rice canopy shows overlapping green blades and numerous pale-gold panicles bending over the foliage.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0035,RGB0035.png,Young rice seedlings stand in evenly spaced rows through shallow reflective water and muddy soil.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0036,RGB0036.png,Green rice leaves and developing panicles are shown in close detail against a softly blurred field.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0037,RGB0037.png,A broad rice field contains patches of green and yellowing mature plants extending toward a distant tree line.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0038,RGB0038.png,"Dense rice stalks carry green and golden panicles, with mature grain heads bending among long leaves.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0039,RGB0039.png,A wide view of a rice paddy shows abundant green foliage and ripening panicles across the field.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0040,RGB0040.png,Close rice plants display upright green leaves and small developing panicles against a softly blurred green background.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0041,RGB0041.png,"Young rice plants grow in rows through shallow muddy water, with reflections visible between the green shoots.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0042,RGB0042.png,"A flooded rice paddy shows young green plants in orderly rows, with shallow reflective water between the seedlings and a tree-lined rural horizon.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0043,RGB0043.png,Mature rice panicles with golden grains droop among green and yellowing leaves in a dense field.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0044,RGB0044.png,"Young rice plants grow in spaced rows through shallow water, with muddy reflections visible around the plant bases.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0045,RGB0045.png,A broad flooded paddy contains evenly spaced green rice clumps rising from reflective muddy water.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0046,RGB0046.png,Dense rice plants display overlapping green leaves and ripening panicles in mixed green and golden shades.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0047,RGB0047.png,Rain-kissed rice leaves and developing panicles show visible water droplets and layered green foliage.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0048,RGB0048.png,A wide rice field contains dense green stalks and pale golden panicles extending toward a distant tree line.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0049,RGB0049.png,A mature rice paddy shows heavy golden grain heads bending over thick green foliage across the field.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0050,RGB0050.png,"A dense rice paddy contains green stalks and drooping yellow-green panicles, with some leaves showing small visible spots.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0051,RGB0051.png,"Mature rice panicles bend among long green leaves in a dense field, with a softly blurred tree line in the background.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0052,RGB0052.png,A rice field shows dense green foliage and grain-bearing panicles in mixed green and golden shades.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0053,RGB0053.png,Heavy golden-green rice panicles arch over upright green leaves across a mature paddy.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0054,RGB0054.png,A sunlit rice crop displays slender green leaves and developing grain heads against a softly blurred field.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0055,RGB0055.png,A dense rice field contains green stalks and pale yellow-green panicles bending over the crop canopy.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0056,RGB0056.png,Tightly packed rice plants show layered green leaves and drooping grain-bearing panicles across the field.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0057,RGB0057.png,"A broad rice field is filled with dense green stalks and pale golden-green panicles, with a distant tree line beneath a lightly clouded sky.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0058,RGB0058.png,"Tall green rice plants and heavy yellow-green grain heads cover the field, forming a dense canopy under bright daylight.",soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0059,RGB0059.png,A mature rice crop stretches across the foreground with dense green leaves and drooping golden-green panicles beneath a soft blue sky.,soil;weather;geography;crop_history;text,synthetic_prototype
+FIELD0060,RGB0060.png,"An expansive rice paddy shows closely packed green plants and grain-bearing panicles, with a distant line of trees at the horizon.",soil;weather;geography;crop_history;text,synthetic_prototype

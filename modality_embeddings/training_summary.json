@@ -1,0 +1,16 @@
+{
+  "clip_checkpoint": "openai/clip-vit-base-patch32",
+  "bge_target_dimension": 768,
+  "rgb_images_matched": 60,
+  "clip_image_feature_dimension": 512,
+  "tabular_modalities_trained": [
+    "soil",
+    "weather",
+    "geography",
+    "crop_history"
+  ],
+  "text_strategy": "Retain BGE text embeddings directly",
+  "objective": "Cosine alignment to each modality's own BGE description embedding",
+  "joint_consensus": false,
+  "multispectral": "Not included yet; no dataset available in current project data"
+}
